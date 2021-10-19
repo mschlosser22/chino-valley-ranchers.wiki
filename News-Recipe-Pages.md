@@ -9,3 +9,7 @@ Navigate to the main /news or /recipes page depending on what type of article yo
 ![](https://github.com/mschlosser22/chino-valley-ranchers/blob/main/public/images/markup/markuphero-x6px8SK8mgtG5fZMuNn4.png)
 
 **Note: The body content of these articles can be directly copied and pasted from the Google Doc program and formatting should carry over.**
+
+![](https://github.com/mschlosser22/chino-valley-ranchers/blob/main/public/images/markup/markuphero-KkdwJyD8k0mF9Ac7MljW.png)
+
+**Note: When done make sure you click the Blue save button for changes to take affect on the production site (after build processes run)**
