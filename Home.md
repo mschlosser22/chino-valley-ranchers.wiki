@@ -13,6 +13,8 @@ To enter the Admin Panel/Edit mode you can visit the following URL on the **Deve
 
 ![](https://github.com/mschlosser22/chino-valley-ranchers/blob/main/public/images/markuphero-1zAyrk5XLYQfAv9JmplQ.png)
 
+_**Note: Only people who we have added to this repo will be able to make any edits to the website.**_
+
 You should only be able to login and make changes using the above development website.
 
 Once built (automatic after changes are saved) the changes will then show up on the **Production** version of the website ([https://www.chinovalleyranchers.com/](https://www.chinovalleyranchers.com/))
