@@ -1,0 +1,9 @@
+# Managing News and Recipe Articles
+
+This will give you some basic details on how to manage articles on the website.
+
+## Add a News/Recipe Article
+
+Navigate to the main /news or /recipes page depending on what type of article you want to create. At the top left corner of the page you should see a +New button, click this to add a new article of the corresponding type.
+
+https://github.com/mschlosser22/chino-valley-ranchers/blob/main/public/images/markup/markuphero-x6px8SK8mgtG5fZMuNn4.png
