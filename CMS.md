@@ -18,3 +18,15 @@ If the content is live-editable you can begin to directly edit it in-place. The 
 
 If an image is live-editable you will see the media manager pop up when you click on an image. Here you can upload and insert images into the website in place of the previous image(s). **When doing image replacements its recommended to create a new branch to work out so you can do a double check of how the new image looks at different screen resolutions as it may not be the same size/aspect ration as the image you just replaced.**
 
+## Component Editor
+
+There are instances where you wont be able to edit the content directly in the live-editor for various reasons however you should still be able to find this content in the component editor interface. When you click on a new section/component,(think of these as blocks stacked on top of one another in a column to form a complete webpage), you will see a toolbar appear with a pencil icon. This pencil icon will allow you to edit content/settings in the section/component. 
+
+![](https://github.com/mschlosser22/chino-valley-ranchers/blob/main/public/images/markup/markuphero-ZcXRQWK1EzeLpa6IB5fB.png)
+
+The component editor will look similar to the following:
+
+![](https://github.com/mschlosser22/chino-valley-ranchers/blob/main/public/images/markup/markuphero-qE7uohl1osS0lqo0Zpz3.png)
+
+Your changes here in the component editor should also show up in real time as you make them. **Note: Some settings such as Image Alt tags or anything else that is always hidden from the screen will always show up here.**
+
