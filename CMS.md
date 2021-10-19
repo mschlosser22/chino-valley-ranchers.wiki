@@ -12,3 +12,7 @@ The CMS includes a live-editor feature, this feature allows you to directly edit
 
 ![](https://github.com/mschlosser22/chino-valley-ranchers/blob/main/public/images/markup/markuphero-9GEVR4mhWNpymcaOdrDP.png)
 
+If the content is live-editable you can begin to directly edit it in-place. The following shows you a basic example: 
+
+![](https://github.com/mschlosser22/chino-valley-ranchers/blob/main/public/images/markup/2021-10-18%2023.04.02.gif)
+
