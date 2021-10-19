@@ -9,7 +9,8 @@ This site is a statically generated website so even though your changes will sho
 ## Admin/Edit Mode
 
 To enter the Admin Panel/Edit mode you can visit the following URL on the **Development site**: 
-
 [https://chino-valley-ranchers.vercel.app/cvr-admin](https://chino-valley-ranchers.vercel.app/cvr-admin)
+
+You should only be able to login and make changes using the above development website.
 
 Once built (automatic after changes are saved) the changes will then show up on the **Production** version of the website ([https://www.chinovalleyranchers.com/](https://www.chinovalleyranchers.com/))
