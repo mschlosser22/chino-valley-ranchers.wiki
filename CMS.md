@@ -16,3 +16,5 @@ If the content is live-editable you can begin to directly edit it in-place. The 
 
 ![](https://github.com/mschlosser22/chino-valley-ranchers/blob/main/public/images/markup/2021-10-18%2023.04.02.gif)
 
+If an image is live-editable you will see the media manager pop up when you click on an image. Here you can upload and insert images into the website in place of the previous image(s). When doing image replacements its recommended to create a new branch to work out so you can do a double check of how the new image looks at different screen resolutions as it may not be the same size/aspect ration as the image you just replaced.
+
