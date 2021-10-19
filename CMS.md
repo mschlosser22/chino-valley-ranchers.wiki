@@ -30,3 +30,9 @@ The component editor will look similar to the following:
 
 Your changes here in the component editor should also show up in real time as you make them. **Note: Some settings such as Image Alt tags or anything else that is always hidden from the screen will always show up here.**
 
+## Page Editor
+
+There are some settings such as meta tags etc that are scoped to a page level. These should show up in the Page Editor panel. To make changes to page settings click on the blue pencil icon in the bottom left hand corner of the page you want to edit.
+
+![](https://github.com/mschlosser22/chino-valley-ranchers/blob/main/public/images/markup/markuphero-zHnS1j82HW8tWbEYJFRC.png)
+
