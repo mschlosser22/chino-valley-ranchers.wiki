@@ -4,8 +4,11 @@ This CMS lets you edit any page that you navigate to _(while in Edit mode)_. Onc
 
 ![](https://github.com/mschlosser22/chino-valley-ranchers/blob/main/public/images/markup/markuphero-9v6jbliqczWkZcmhTcfB.png)
 
-The following section will give you an overview of all the basic features/sections of the CMS
+You can now begin editing the website
 
-## Panels
+## Live Editor
 
-The CMS
+The CMS includes a live-editor feature, this feature allows you to directly edit some content and see the changes as they happen, so you know exactly how the content will look. If content is editable via the live-editor it will have a blue border once you have clicked on it. **Note: not all content is live-editable**
+
+![](https://github.com/mschlosser22/chino-valley-ranchers/blob/main/public/images/markup/markuphero-9GEVR4mhWNpymcaOdrDP.png)
+
