@@ -36,3 +36,6 @@ There are some settings such as meta tags etc that are scoped to a page level. T
 
 ![](https://github.com/mschlosser22/chino-valley-ranchers/blob/main/public/images/markup/markuphero-zHnS1j82HW8tWbEYJFRC.png)
 
+Again changes here should also show up in real-time if they are visible on the webpage. Note: For News/Recipe pages you will make all your content changes in this panel.
+
+![](https://github.com/mschlosser22/chino-valley-ranchers/blob/main/public/images/markup/markuphero-UW5K0s2K2154UwU6GZRV.png)
