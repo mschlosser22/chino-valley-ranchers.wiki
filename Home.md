@@ -1,3 +1,7 @@
 # Welcome to the chino-valley-ranchers wiki!
+
 This guide will show you how to edit the Chino Valley Ranchers site and use the live-editor features.
 
+## Things to keep in mind
+
+This site is a statically generated website so even though your changes will show up in real-time when in **Edit** mode the non Edit mode version of the site (what the users see) will be a minute or so behind. This is because any change/addition you make has to be rendered and ran through a build script which will generate the corresponding static html webpages. If a change you made doesn't show up right away just give it a few minutes and check again, you can also check the build status in the Vercel dashboard, a yellow light means the site is still building and a green light means everything should be good to go.
