@@ -14,6 +14,7 @@ To enter the Admin Panel/Edit mode you can visit the following URL on the **Deve
 ![](https://github.com/mschlosser22/chino-valley-ranchers/blob/main/public/images/markuphero-1zAyrk5XLYQfAv9JmplQ.png)
 
 _**Note: Only people who we have added to this repo will be able to make any edits to the website.**_
+_**Note: If you are having issues getting the admin menus to pull up try right clicking anywhere in /crv-admin -> inspect -> right click the refresh button next to the url bar-> select empty cache and hard reload -> login again**_
 
 You should only be able to login and make changes using the above development website.
 
